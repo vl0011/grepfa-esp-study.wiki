@@ -44,7 +44,9 @@
 - void* const pvParameters
 > 태스크 매게변수에 전달할 포인터
 - UBaseType_ t uxPriority
-> 작업 우선순위 입니다. MPU 시스템을 지원하는 경우, portPRIVILEGE_BIT 매크로를 OR 연산해서 시스템 모드로 설정할 수 있습니다. 숫자가 커질수록 우선순의가 높은 작업이며, 입력가능한 범위는 0~(configMAX_PRIORITIES - 1) 입니다.
+> 작업 우선순위 입니다.  
+> MPU 시스템을 지원하는 경우, `portPRIVILEGE_BIT` 매크로를 `OR` 연산해서 시스템 모드로 설정할 수 있습니다.  
+> 숫자가 커질수록 우선순의가 높은 작업이며, 입력가능한 범위는 `0` ~ `(configMAX_PRIORITIES - 1)` 입니다.
 - TaskHandle_t* const pxCreatedTask
 > 태스크의 핸들러를 저장할 변수 포인터
 - const BaseType_t xCoreID
